@@ -1,16 +1,20 @@
-## Hi there 👋
+# Pritam Chavan
 
-<!--
-**pritam360/pritam360** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software and AI ML engineer based in San Francisco. I build production agents, distributed systems, and evaluation tooling.
 
-Here are some ideas to get you started:
+## Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Production AI agents and evaluation
+* Distributed systems and backend services
+* Observability and incident response tooling
+
+## Selected work
+
+* [incident analyzer](https://github.com/pritam360/incident-analyzer) for AI assisted incident analysis
+* [distributed job scheduler](https://github.com/pritam360/distributed-job-scheduler) with Redis backed queues and Prometheus metrics
+* [agent mesh](https://github.com/pritam360/agent-mesh) exploring Kubernetes operators for agent services
+* [sentinel](https://github.com/pritam360/sentinel) for automated pull request review
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/pritamchavan12)
